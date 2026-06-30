@@ -9,7 +9,7 @@ This project was developed as part of a university mobile development unit and f
 - Win detection logic
 - Responsive UI using Jetpack Compose
 - ViewModel-based state management
--   
+
 ## How to run
 1. Clone the repository
 2. Open in Android Studio
